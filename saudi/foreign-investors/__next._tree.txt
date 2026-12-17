@@ -1,0 +1,7 @@
+:HL["/darelwasl-preview/_next/static/chunks/327d_nfom0ge5.css","style"]
+:HL["/darelwasl-preview/fonts/readex-pro-latin.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/darelwasl-preview/mark.svg","image"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"foreign-investors","s":["activation","more-services","pro-services"]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"saudi","h":262208,"c":"$Q2"}]]
+0:{"b":"QVL41BQ-u1q9NKcaV0G5e","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
